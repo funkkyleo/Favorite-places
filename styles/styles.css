@@ -3,6 +3,22 @@ h1{
   color: white;
   text-align: center;
 }
-body {background-color: rgb(2, 2, 10);
 
+body{
+  background-color: rgb(2, 2, 10);
+}
+
+h3 { 
+  color: green;
+  text-align: right;
+}
+
+h2{ 
+  color: rgb(197, 195, 190);
+}
+
+p{ color: white;
+}
+ul{
+  color: white;
 }
