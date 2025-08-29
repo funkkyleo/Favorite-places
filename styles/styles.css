@@ -1,4 +1,8 @@
 h1{ 
-  background: navy;
+  background: rgb(18, 18, 59);
   color: white;
+  text-align: center;
+}
+body {background-color: rgb(2, 2, 10);
+
 }
