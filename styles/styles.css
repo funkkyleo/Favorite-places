@@ -1,6 +1,6 @@
 h1{ 
   background: rgb(18, 18, 59);
-  color: white;
+  color: rgb(197, 195, 190);
   text-align: center;
 font-family: 'Courier New', Courier, monospace;
 }
@@ -31,6 +31,7 @@ h4{
 h5{
   color: rgb(128, 128, 173);
   text-align: center;
+  font-size: medium;
 }
 
 ul{
