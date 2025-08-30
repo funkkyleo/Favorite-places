@@ -2,6 +2,7 @@ h1{
   background: rgb(18, 18, 59);
   color: white;
   text-align: center;
+font-family: 'Courier New', Courier, monospace;
 }
 
 body{
@@ -15,11 +16,16 @@ h3 {
 
 h2{ 
   color: rgb(197, 195, 190);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-p{ color: white;
+p{ 
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
+
 ul{
   color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
